@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Procedural Multi-DoF Robotic Arm Dataset — Jialong Ning</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light">
+    <link rel="icon" href="../../favicon.ico" sizes="any">
+    <link rel="icon" type="image/svg+xml" href="../../images/favicon.svg">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" type="text/css" href="../../stylesheet.css">
+  </head>
+  <body>
+    <main class="page project-page">
+      <a class="back-link" href="../../#projects">&larr; Back to homepage</a>
+      <h1 class="project-title">Procedural Multi-DoF Robotic Arm Dataset (MuJoCo / MJCF)</h1>
+      <p class="project-meta">Data Generation Pipeline &amp; Simulation &middot; 2024</p>
+
+      <figure class="project-hero">
+        <img src="../../images/robot_arm_dataset.jpg" alt="Sample procedurally generated multi-DoF robotic arms rendered in MuJoCo">
+      </figure>
+
+      <article class="project-body">
+        <h2>Overview</h2>
+        <p>
+          Developed a procedural dataset generation pipeline producing diverse multi-degree-of-freedom (DoF) robotic arm models in MJCF format, built to support downstream learning models that infer kinematic URDF descriptions directly from robotic motion videos.
+        </p>
+
+        <h2>Technical Highlights</h2>
+        <ul>
+          <li><strong>Parametric Link Geometry:</strong> Initialized link geometry from Denavit&ndash;Hartenberg (DH) parameters, originally using Fusion 360 spine curves and loft operations exported to STL meshes.</li>
+          <li><strong>Dual-Quaternion Interpolation:</strong> Replaced CAD lofting with dual-quaternion-based surface interpolation after loft failures occurred on extreme DH configurations, yielding smoother, reliably watertight geometry across the parameter space.</li>
+          <li><strong>Parameter Space Tuning:</strong> Refined DH sampling ranges to suppress degenerate or excessively twisted link shapes caused by large angular offsets.</li>
+          <li><strong>Automated MJCF Assembly:</strong> Implemented an automated assembly script that selects compatible links, constructs articulated kinematic chains, and outputs simulator-ready MJCF files for visualization and training in MuJoCo.</li>
+        </ul>
+      </article>
+
+      <footer class="site-footer">
+        <p><a href="../../">Jialong Ning</a></p>
+      </footer>
+    </main>
+  </body>
+</html>

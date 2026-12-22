@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Two-Link Robotic Arm Control — Jialong Ning</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light">
+    <link rel="icon" href="../../favicon.ico" sizes="any">
+    <link rel="icon" type="image/svg+xml" href="../../images/favicon.svg">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" type="text/css" href="../../stylesheet.css">
+  </head>
+  <body>
+    <main class="page project-page">
+      <a class="back-link" href="../../#projects">&larr; Back to homepage</a>
+      <h1 class="project-title">Two-Link Robotic Arm Control via MPC and Reinforcement Learning</h1>
+      <p class="project-meta">Optimal Control &amp; Deep RL &middot; 2024</p>
+
+      <figure class="project-hero">
+        <img src="../../images/two_link_arm.gif" alt="Animated simulation of a two-link robotic arm reaching a 2D target">
+      </figure>
+
+      <article class="project-body">
+        <h2>Overview</h2>
+        <p>
+          Implemented and compared optimal control and model-free deep reinforcement learning approaches to guide a planar two-link robotic arm's end effector to arbitrary target coordinates in 2D space.
+        </p>
+
+        <h2>Methods Implemented</h2>
+        <ul>
+          <li><strong>Neural-Network-Assisted MPC:</strong> Paired a Model Predictive Control (MPC) framework with a learned neural network predicting joint accelerations, minimizing end-effector-to-goal tracking error over the prediction horizon.</li>
+          <li><strong>Deep Q-Network (DQN):</strong> Built a custom Q-network with experience replay to learn discrete control actions for target reaching without an explicit dynamics model.</li>
+          <li><strong>Proximal Policy Optimization (PPO):</strong> Trained continuous-control policies using <code>stable-baselines3</code> with vectorized parallel environments to accelerate sample collection and convergence.</li>
+        </ul>
+      </article>
+
+      <footer class="site-footer">
+        <p><a href="../../">Jialong Ning</a></p>
+      </footer>
+    </main>
+  </body>
+</html>

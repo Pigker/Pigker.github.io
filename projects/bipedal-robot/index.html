@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Serial-Structured Bipedal Robot — Jialong Ning</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light">
+    <link rel="icon" href="../../favicon.ico" sizes="any">
+    <link rel="icon" type="image/svg+xml" href="../../images/favicon.svg">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" type="text/css" href="../../stylesheet.css">
+  </head>
+  <body>
+    <main class="page project-page">
+      <a class="back-link" href="../../#projects">&larr; Back to homepage</a>
+      <h1 class="project-title">Serial-Structured Bipedal Robot: Hardware Design &amp; RL Locomotion</h1>
+      <p class="project-meta">Mechatronics &amp; Reinforcement Learning &middot; 2024</p>
+
+      <figure class="project-hero">
+        <img src="../../images/bipedal_robot.jpg" alt="3D-printed serial-structured bipedal robot powered by a Raspberry Pi">
+      </figure>
+
+      <article class="project-body">
+        <h2>Overview</h2>
+        <p>
+          Designed, fabricated, and controlled a wheel-free bipedal walking robot from scratch, combining CAD prototyping and embedded hardware integration with simulation-based reinforcement learning in MuJoCo.
+        </p>
+
+        <h2>Hardware &amp; Control Pipeline</h2>
+        <ul>
+          <li><strong>Mechanical Prototyping:</strong> Sketched and CAD-modeled a serial-structured bipedal platform, fabricated legs via 3D printing, and iteratively expanded per-leg degrees of freedom to improve gait capability.</li>
+          <li><strong>Embedded Integration:</strong> Integrated electronics and control scripts on a Raspberry Pi to verify actuator wiring, timing, and initial open-loop walking gaits.</li>
+          <li><strong>Simulation &amp; RL Training:</strong> Built a custom Gymnasium environment backed by MuJoCo and trained locomotion policies with PPO (<code>stable-baselines3</code>), iterating on reward shaping to stabilize forward walking.</li>
+          <li><strong>Parameter Optimization:</strong> Benchmarked sinusoidal gait generation tuned via hill-climbing against RL-based policies for faster walking speed, highlighting compute and sim-to-real trade-offs.</li>
+        </ul>
+
+        <h2>Demonstrations</h2>
+        <div class="video-wrap">
+          <iframe src="https://www.youtube.com/embed/PUF_r42KNEg" title="Bipedal robot PPO simulation in MuJoCo" allowfullscreen loading="lazy"></iframe>
+        </div>
+        <p class="video-caption">MuJoCo / Gymnasium simulation training with PPO.</p>
+
+        <div class="video-wrap">
+          <iframe src="https://www.youtube.com/embed/8UWeWlO6ypI" title="Bipedal robot upgraded hardware gait test" allowfullscreen loading="lazy"></iframe>
+        </div>
+        <p class="video-caption">Upgraded multi-DoF hardware platform with hill-climbing gait tuning.</p>
+
+        <div class="video-wrap">
+          <iframe src="https://www.youtube.com/embed/CLA4x7UixoA" title="Serial-structured bipedal robot full project overview" allowfullscreen loading="lazy"></iframe>
+        </div>
+        <p class="video-caption">End-to-end project walkthrough from prototyping to locomotion testing.</p>
+      </article>
+
+      <footer class="site-footer">
+        <p><a href="../../">Jialong Ning</a></p>
+      </footer>
+    </main>
+  </body>
+</html>
