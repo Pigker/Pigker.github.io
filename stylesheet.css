@@ -266,25 +266,15 @@ h2 {
   margin: 0;
 }
 
-/* Featured Video Project (inside Selected Projects) */
-.research-item {
-  display: flex;
-  flex-direction: column;
-  padding: 10px 16px 14px;
-}
-
-.research-title {
-  font-weight: 700;
-}
-
+/* Project Detail Embedded Video & Metadata */
 .research-areas {
-  margin-top: 8px;
-  font-size: 13.5px;
+  margin-top: 6px;
+  font-size: 13px;
   color: var(--text-muted);
 }
 
 .research-media {
-  margin: 12px 0 0;
+  margin: 0 0 22px;
   width: 100%;
 }
 
@@ -388,6 +378,16 @@ h2 {
 .one-tall,
 .one-tall .two {
   height: 152px;
+}
+
+.one-wide,
+.one-wide .two {
+  height: 91px;
+}
+
+.one-wide img,
+.one-wide video {
+  object-fit: contain;
 }
 
 .two {
@@ -641,6 +641,11 @@ code {
   .one-tall,
   .one-tall .two {
     height: 104px;
+  }
+
+  .one-wide,
+  .one-wide .two {
+    height: 59px;
   }
 
   .colored-box {
