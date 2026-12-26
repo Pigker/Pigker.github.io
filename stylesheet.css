@@ -266,6 +266,45 @@ h2 {
   margin: 0;
 }
 
+/* Featured Video Project (inside Selected Projects) */
+.research-item {
+  display: flex;
+  flex-direction: column;
+  padding: 12px 16px 4px;
+}
+
+.research-title {
+  font-weight: 700;
+}
+
+.research-areas {
+  margin-top: 8px;
+  font-size: 13.5px;
+  color: var(--text-muted);
+}
+
+.research-media {
+  margin: 12px 0 0;
+  width: 100%;
+}
+
+.research-media video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: contain;
+  border: 1px solid var(--border);
+  border-radius: 2px;
+  background: #ffffff;
+}
+
+.research-caption {
+  margin-top: 6px;
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
 /* Publications & Projects (Jon Barron Grid) */
 .papers {
   display: flex;
